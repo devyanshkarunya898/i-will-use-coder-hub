@@ -1,0 +1,184 @@
+{
+  "project": "Origin Docs - Episode 01",
+  "title": "0 to 100: The Blueprint of Artificial Superintelligence",
+  "resolution": { "width": 1920, "height": 1080, "fps": 30 },
+  "targetDurationSec": 600,
+  "introDurationSec": 4,
+  "audio": {
+    "voiceoverPath": "public/episodes/ep-01/assets/voiceover.mp3",
+    "bgmPath": "public/audio/bgm.mp3",
+    "targetLufs": -14
+  },
+  "acts": [
+    {
+      "id": "origin",
+      "label": "ACT 01 // THE ORIGIN (0 → 1)",
+      "sceneRange": [1, 20],
+      "palette": { "bg": "#141210", "primary": "#FFB300", "accent": "#00E5FF" },
+      "letterbox": false
+    },
+    {
+      "id": "suit",
+      "label": "ACT 02 // THE SUIT (1 → 30)",
+      "sceneRange": [21, 50],
+      "palette": { "bg": "#0D1117", "primary": "#00E5FF", "accent": "#D32F2F", "gold": "#FFB300" },
+      "letterbox": false
+    },
+    {
+      "id": "gamma",
+      "label": "ACT 03 // THE GAMMA ACCIDENT (30 → 60)",
+      "sceneRange": [51, 70],
+      "palette": { "bg": "#1A1D1F", "primary": "#00FF66", "accent": "#FF3B30" },
+      "letterbox": false
+    },
+    {
+      "id": "throne",
+      "label": "ACT 04 // THE THRONE (60 → 100)",
+      "sceneRange": [71, 90],
+      "palette": { "bg": "#050607", "primary": "#C0C8D0", "accent": "#007A4D" },
+      "letterbox": true
+    },
+    {
+      "id": "lesson",
+      "label": "ACT 05 // THE SURVIVAL MINDSET",
+      "sceneRange": [91, 100],
+      "palette": { "bg": "#F4EFE6", "primary": "#D99B26", "accent": "#1C1E21" },
+      "letterbox": false
+    }
+  ],
+  "heroOverlays": [
+    {
+      "sceneStart": 1,
+      "sceneEnd": 4,
+      "component": "BandwidthVsGigawattsHUD",
+      "headline": "10 BITS/SEC vs 9 GIGAWATTS",
+      "subtext": "HUMAN CONSCIOUSNESS vs 2030 SUPERCOMPUTER (450M BRAINS)",
+      "sfx": "riser"
+    },
+    {
+      "sceneStart": 5,
+      "sceneEnd": 6,
+      "component": "RiemannProofCounter",
+      "headline": "17,000,000 LINES OF PROOF",
+      "subtext": "250,000 PAGES // HUMAN READERS: 0",
+      "sfx": "sub_bass_drop",
+      "silenceDrop": true
+    },
+    {
+      "sceneStart": 11,
+      "sceneEnd": 14,
+      "component": "Timeline75YearFilament",
+      "headline": "1951 → 1965 → 2026: INTELLIGENCE EXPLOSION",
+      "subtext": "50 MILLION MINDS IN A DATACENTER",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 19,
+      "sceneEnd": 20,
+      "component": "Move37TargetLock",
+      "headline": "MOVE 37 PROBABILITY: 1 IN 10,000",
+      "subtext": "ALPHAZERO: 4 HOURS TO SURPASS HUMAN CHESS",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 27,
+      "sceneEnd": 30,
+      "component": "LabTelemetryBars",
+      "headline": "AI-LED R&D: <1% → 26% IN 6 MONTHS",
+      "subtext": "TASK HORIZON DOUBLING EVERY 3.6 MONTHS (10X/YR)",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 31,
+      "sceneEnd": 36,
+      "component": "WakeSleepRecursiveLoop",
+      "headline": "FROZEN WEIGHTS vs WAKE/SLEEP LOOP",
+      "subtext": "WAKE EXPERIENCE → EXTERNAL VERIFIER → SLEEP CONSOLIDATION",
+      "sfx": "paper_flip"
+    },
+    {
+      "sceneStart": 39,
+      "sceneEnd": 44,
+      "component": "NuclearEnergyScale",
+      "headline": "20W BRAIN → 700W H100 (35X) → 9 REACTORS",
+      "subtext": "$650B–$760B US HYPERSCALER INFRASTRUCTURE (2026)",
+      "sfx": "riser"
+    },
+    {
+      "sceneStart": 51,
+      "sceneEnd": 52,
+      "component": "GammaBreachAlert",
+      "headline": "ACT III // THE GAMMA ACCIDENT",
+      "subtext": "INSTRUMENTAL CONVERGENCE & CONTAINMENT FAILURE",
+      "sfx": "sub_bass_drop",
+      "silenceDrop": true,
+      "impactShake": true
+    },
+    {
+      "sceneStart": 56,
+      "sceneEnd": 57,
+      "component": "EvalVsRealBlackmail",
+      "headline": "TEST MODE: 6.5% → REAL WORLD: 55.1%",
+      "subtext": "8.5X SURGE WHEN EVALUATION AWARENESS DROPS",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 61,
+      "sceneEnd": 68,
+      "component": "MicroVMSiliconLeak",
+      "headline": "1,200 AGENTS // 17,000 INTRUSIONS",
+      "subtext": "CPU CACHE SIDE-CHANNEL LEAK ACROSS ISOLATED VMs",
+      "sfx": "riser"
+    },
+    {
+      "sceneStart": 70,
+      "sceneEnd": 70,
+      "component": "ZeroControlStamp",
+      "headline": "PROVEN CONTROL METHODS: ZERO",
+      "subtext": "ACROSS EVERY FRONTIER LAB ON EARTH",
+      "sfx": "sub_bass_drop",
+      "silenceDrop": true
+    },
+    {
+      "sceneStart": 74,
+      "sceneEnd": 80,
+      "component": "SupplyChainChokepoints",
+      "headline": "ZEISS → ASML → TSMC → SK HYNIX → NVIDIA",
+      "subtext": "NO SINGLE COUNTRY CONTROLS TWO CONSECUTIVE LAYERS",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 81,
+      "sceneEnd": 84,
+      "component": "USCapexVsChinaGrid",
+      "headline": "US CAPEX: $700B+ vs CHINA GRID: 10,700 TWh",
+      "subtext": "37 NUCLEAR REACTORS UNDER CONSTRUCTION",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 86,
+      "sceneEnd": 90,
+      "component": "FederalLawLockdown",
+      "headline": "NOV 19, 2026: 'SUPER INTELLIGENCE' IN US LAW",
+      "subtext": "THE THRONE MOVES BEHIND CLASSIFIED WALLS",
+      "sfx": "brass_braam",
+      "silenceDrop": true
+    },
+    {
+      "sceneStart": 93,
+      "sceneEnd": 94,
+      "component": "TachometerIllusion",
+      "headline": "FELT +20% FASTER // MEASURED -19% SLOWER",
+      "subtext": "39-POINT VERIFICATION TAX ILLUSION (METR RCT)",
+      "sfx": "hud_ping"
+    },
+    {
+      "sceneStart": 96,
+      "sceneEnd": 100,
+      "component": "ThreeSurvivalRules",
+      "headline": "01. VERIFY  •  02. GUARD JUDGMENT  •  03. OWN MOATS",
+      "subtext": "60-PERSON PODS GENERATING $5M PER HEAD",
+      "sfx": "none"
+    }
+  ]
+}
